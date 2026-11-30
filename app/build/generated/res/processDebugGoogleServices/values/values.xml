@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">110919659769</string>
+    <string name="google_api_key" translatable="false">AIzaSyAJPag010KTQLOJ2MAoOH7U1y2xH5Z88PY</string>
+    <string name="google_app_id" translatable="false">1:110919659769:android:983b5f0eb0aaf3ad657228</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAJPag010KTQLOJ2MAoOH7U1y2xH5Z88PY</string>
+    <string name="google_storage_bucket" translatable="false">food-reviews-519c6.firebasestorage.app</string>
+    <string name="project_id" translatable="false">food-reviews-519c6</string>
+</resources>

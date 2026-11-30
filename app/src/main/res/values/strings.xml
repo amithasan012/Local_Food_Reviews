@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Local Food Reviews</string>
+    <string name="cuisine_format">Cuisine: %1$s</string>
+    <string name="by_user_on_date">%1$s&#10;%2$s</string>
+    <string name="just_now">Just now</string>
+</resources>

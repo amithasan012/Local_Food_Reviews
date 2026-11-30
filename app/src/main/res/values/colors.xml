@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Distinct Local Food Reviews palette: forest green, saffron, warm ivory. -->
+    <color name="food_primary">#1B5E20</color>
+    <color name="food_primary_dark">#0E3C18</color>
+    <color name="food_secondary">#F4B942</color>
+    <color name="food_cream">#FFF8E7</color>
+    <color name="food_surface">#FFFFFF</color>
+    <color name="food_text">#161616</color>
+    <color name="food_muted">#5F625B</color>
+    <color name="food_outline">#D9D2BF</color>
+    <color name="food_drawer_header">#E8F3E5</color>
+    <color name="food_error">#8A5A00</color>
+</resources>

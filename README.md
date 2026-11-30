@@ -1,7 +1,8 @@
 # Local Food Reviews - A Firebase-Based Restaurant Review and Discovery App
 
 <p align="center">
- <img width="300" height="300" alt="ramen" src="https://github.com/user-attachments/assets/3056abe0-9afc-40a0-aa79-fd50942033fc" />
+ <img width="512" height="512" alt="cutlery" src="https://github.com/user-attachments/assets/13e43389-13cf-4df9-89eb-7cb8798d9324" />
+
 </p>
 
 <p align="center">

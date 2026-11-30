@@ -17,6 +17,7 @@ drawable bg_header
 drawable bg_nav_item
 drawable bg_photo_placeholder
 drawable bg_review_avatar
+drawable ic_launcher_background
 id action_loginFragment_to_registerFragment
 id avatar_initial
 id cancel_edit_button
@@ -88,6 +89,9 @@ layout fragment_register
 layout item_review
 layout nav_header
 menu drawer_menu
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
 navigation mobile_navigation
 string app_name
 string by_user_on_date

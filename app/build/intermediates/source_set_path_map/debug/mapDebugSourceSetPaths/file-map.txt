@@ -52,11 +52,11 @@ com.localfoodreviews.app-appcompat-resources-1.7.0-50 C:\Users\M.R.Amit Hasan\.g
 com.localfoodreviews.app-startup-runtime-1.1.1-51 C:\Users\M.R.Amit Hasan\.gradle\caches\8.9\transforms\ea734686f2a5f35cb6f20165de1a9220\transformed\startup-runtime-1.1.1\res
 com.localfoodreviews.app-lifecycle-livedata-core-2.8.7-52 C:\Users\M.R.Amit Hasan\.gradle\caches\8.9\transforms\f44ed91cf6fc502cac75f3e473f3ff75\transformed\lifecycle-livedata-core-2.8.7\res
 com.localfoodreviews.app-activity-1.8.0-53 C:\Users\M.R.Amit Hasan\.gradle\caches\8.9\transforms\f9ee7fe7614d9db8f3704be31ef877c3\transformed\activity-1.8.0\res
-com.localfoodreviews.app-pngs-54 D:\Mobile Application Project\LocalFoodReviews\app\build\generated\res\pngs\debug
-com.localfoodreviews.app-res-55 D:\Mobile Application Project\LocalFoodReviews\app\build\generated\res\processDebugGoogleServices
-com.localfoodreviews.app-resValues-56 D:\Mobile Application Project\LocalFoodReviews\app\build\generated\res\resValues\debug
-com.localfoodreviews.app-packageDebugResources-57 D:\Mobile Application Project\LocalFoodReviews\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.localfoodreviews.app-packageDebugResources-58 D:\Mobile Application Project\LocalFoodReviews\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.localfoodreviews.app-debug-59 D:\Mobile Application Project\LocalFoodReviews\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.localfoodreviews.app-debug-60 D:\Mobile Application Project\LocalFoodReviews\app\src\debug\res
-com.localfoodreviews.app-main-61 D:\Mobile Application Project\LocalFoodReviews\app\src\main\res
+com.localfoodreviews.app-pngs-54 D:\Mobile Application Project\Local_Food_Reviews\app\build\generated\res\pngs\debug
+com.localfoodreviews.app-res-55 D:\Mobile Application Project\Local_Food_Reviews\app\build\generated\res\processDebugGoogleServices
+com.localfoodreviews.app-resValues-56 D:\Mobile Application Project\Local_Food_Reviews\app\build\generated\res\resValues\debug
+com.localfoodreviews.app-packageDebugResources-57 D:\Mobile Application Project\Local_Food_Reviews\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.localfoodreviews.app-packageDebugResources-58 D:\Mobile Application Project\Local_Food_Reviews\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.localfoodreviews.app-debug-59 D:\Mobile Application Project\Local_Food_Reviews\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.localfoodreviews.app-debug-60 D:\Mobile Application Project\Local_Food_Reviews\app\src\debug\res
+com.localfoodreviews.app-main-61 D:\Mobile Application Project\Local_Food_Reviews\app\src\main\res

@@ -18,7 +18,7 @@ The objective of **Local Food Reviews** is to provide a simple, secure mobile pl
 
 Local Food Reviews is a Kotlin Android application developed in Android Studio with Firebase Authentication and Cloud Firestore. The application focuses on a clear student-project workflow rather than complex commercial features: a user signs in, browses food reviews, searches the feed, posts a review, and can later edit or delete their own review.
 
-The UI uses a distinct **forest-green, saffron, and warm-ivory** design. Input text and labels are black for visibility, primary action buttons use white labels on green, and the selected navigation drawer item uses a dark-green rounded background with white text. The project uses **Cloud Firestore**, not Firebase Realtime Database, and avoids paid APIs. Because Firebase Cloud Storage requires a billing-enabled project under current Firebase policy, the app compresses a selected photo and stores a small data URI in the Firestore review document. This is suitable for a small demonstration project, not a high-volume production image service.
+The UI uses a distinct **forest-green, saffron, and warm-ivory** design. Input text and labels are black for visibility, primary action buttons use white labels on green, and the selected navigation drawer item uses a dark-green rounded background with white text. The project uses **Cloud Firestore**, not Firebase Realtime Database, and avoids paid APIs. Because Firebase Cloud Storage requires a billing-enabled project under current Firebase policy, the app compresses a selected photo and stores a small data URI in the Firestore review document. 
 
 ## Features
 
@@ -99,7 +99,7 @@ The application follows a standard Android architecture suitable for a small Kot
 
 ## Screenshots
 
-> **Note:** The images below are UI screenshots/mock-ups for the implemented Local Food Reviews layouts. Replace the image URLs with your own uploaded GitHub screenshots if you later capture new emulator images.
+
 
 ### Account Management
 
@@ -215,7 +215,7 @@ LocalFoodReviews/
 
 ## Contributions
 
-This is a student project. Improvements and suggestions are welcome. Before adding a feature, keep the project’s free-plan requirement and Firebase security rules in mind. If you change the Firestore document structure, update `firebase/firestore.rules` at the same time.
+Improvements and suggestions are welcome. Before adding a feature, keep the project’s free-plan requirement and Firebase security rules in mind. If you change the Firestore document structure, update `firebase/firestore.rules` at the same time.
 
 ## Contact
 

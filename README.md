@@ -105,31 +105,31 @@ The application follows a standard Android architecture suitable for a small Kot
 
 | Login |
 |---|
-| <img width="300" height="500" alt="Login screen" src="https://github.com/user-attachments/assets/4edc931d-dabd-455e-adfd-6cd782b61489" /> |
+| <img width="233" height="505" alt="image" src="https://github.com/user-attachments/assets/a4fd089e-3ccb-4988-85fd-3da9368fc01d" />|
 | Create Account |
 |---|
-| <img width="300" height="500" alt="Create account screen" src="https://github.com/user-attachments/assets/0de62577-c098-4022-9ca5-db408329ccd4" /> |
+| <img width="233" height="506" alt="image" src="https://github.com/user-attachments/assets/8727f7b0-8026-4ce2-8403-3c74becab4d8" />|
 | Change Password |
 |---|
-| <img width="300" height="500" alt="Change password screen" src="https://github.com/user-attachments/assets/9c84539c-49cb-416a-bd8c-f6dc5a80ce5b" /> |
+| <img width="231" height="502" alt="image" src="https://github.com/user-attachments/assets/ee86c620-6b9e-485f-ba5e-815a803d1f41" />|
 
 ### Restaurant Exploration and Navigation
 
 | Review Feed and Search |
 |---|
-| <img width="300" height="500" alt="Review feed screen" src="https://github.com/user-attachments/assets/92d3ae06-3ec6-41e2-a014-43d81ff144d4" /> |
+| <img width="233" height="506" alt="image" src="https://github.com/user-attachments/assets/7896ad57-c9f1-4ef8-815b-8aeff11ac6f2" />|
 | Navigation Drawer |
 |---|
-| <img width="300" height="500" alt="Navigation drawer screen" src="https://github.com/user-attachments/assets/26975036-2f70-4c9c-b720-9d18f20ee4c4" /> |
+| <img width="231" height="501" alt="image" src="https://github.com/user-attachments/assets/d29da34e-377a-4c7b-a808-a1bfc1a29bdd" />|
 
 ### Review Creation and Management
 
 | Create Review |
 |---|
-| <img width="300" height="500" alt="Create review screen" src="https://github.com/user-attachments/assets/f2134b57-3b3f-4e3f-97d6-76bfb1827e83" /> |
+| <img width="234" height="508" alt="image" src="https://github.com/user-attachments/assets/7ab091bf-2e00-41da-8f68-3d848081db91" />|
 | Your Reviews / Inline Edit |
 |---|
-| <img width="300" height="500" alt="Your reviews screen" src="https://github.com/user-attachments/assets/b027f6b6-87b9-4ebc-a56d-5f65ec339968" /> |
+| <img width="233" height="506" alt="image" src="https://github.com/user-attachments/assets/79eb4f9b-7b7f-4256-abf6-cf7a6054f052" /> |
 
 ## Firebase Data Design
 
